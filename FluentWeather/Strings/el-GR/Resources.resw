@@ -277,24 +277,24 @@
     <value>Αναλυτικά δεδομένα</value>
   </data>
   <data name="ViewAllChanges.Text" xml:space="preserve">
-    <value>Προβολή όλων των αλλαγών</value>
+    <value>View all changes</value>
   </data>
   <data name="Segmented24hours.Content" xml:space="preserve">
-    <value>24 ώρες</value>
+    <value>24 hours</value>
   </data>
   <data name="Segmented12hours.Content" xml:space="preserve">
-    <value>12 ώρες</value>
+    <value>12 hours</value>
   </data>
   <data name="AutoSuggestBoxSearchHeader.Text" xml:space="preserve">
-    <value>Αναζήτηση...</value>
+    <value>Searching...</value>
   </data>
   <data name="BackgroundImageSettingsTitle.Text" xml:space="preserve">
-    <value>Εικόνα φόντου</value>
+    <value>Background image</value>
   </data>
   <data name="AutoRefreshSettingsTitle.Text" xml:space="preserve">
-    <value>Αυτόματη ανανέωση</value>
+    <value>Auto refresh</value>
   </data>
   <data name="AutoSuggestBoxSearchErrorText.Text" xml:space="preserve">
-    <value>Σφάλμα δικτύου, παρακαλούμε ελέγξτε τη σύνδεσή σας στο διαδίκτυο.</value>
+    <value>Network error, please check your internet connection.</value>
   </data>
 </root>
